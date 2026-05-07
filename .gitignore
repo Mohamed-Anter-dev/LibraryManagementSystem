@@ -370,3 +370,13 @@ FodyWeavers.xsd
 # Python cache
 __pycache__/
 *.py[cod]
+
+# Backups and Scripts
+old_backup/
+create_phase*.py
+docx2txt.py
+fix_schema.py
+migrate_files.py
+setup_tests.py
+lms_prd.txt
+LMS_PRD.docx

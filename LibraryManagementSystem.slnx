@@ -1,3 +1,7 @@
 <Solution>
-  <Project Path="LibraryManagementSystem.csproj" />
+  <Project Path="LibraryManagementSystem.API/LibraryManagementSystem.API.csproj" />
+  <Project Path="LibraryManagementSystem.Core/LibraryManagementSystem.Core.csproj" />
+  <Project Path="LibraryManagementSystem.Infrastructure/LibraryManagementSystem.Infrastructure.csproj" />
+  <Project Path="LibraryManagementSystem.Services/LibraryManagementSystem.Services.csproj" />
+  <Project Path="LibraryManagementSystem.Tests/LibraryManagementSystem.Tests.csproj" />
 </Solution>
